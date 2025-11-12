@@ -71,7 +71,7 @@ class CallToActionSlide extends FlutterDeckSlide {
                       ),
                       SizedBox(height: 16),
                       Text(
-                        'Контакт: [email placeholder] • Готовы подключиться к вашему стеку в Google Cloud Platform (GCP), Amazon Web Services (AWS) или на локальной инфраструктуре.',
+                        'Контакт: kamenetskiyto@gmail.com • Готовы подключиться к вашему стеку в Google Cloud Platform (GCP), Amazon Web Services (AWS) или на локальной инфраструктуре.',
                       ),
                     ],
                   ),
@@ -85,10 +85,7 @@ class CallToActionSlide extends FlutterDeckSlide {
                   children: <Widget>[
                     const _PulseButton(),
                     const SizedBox(width: 16),
-                    const NeoBadge(
-                      label: 'Ссылка на лендинг Риты',
-                      icon: Icons.link,
-                    ),
+                    const NeoBadge(label: 'Лэндинг', icon: Icons.link),
                   ],
                 ),
               ),

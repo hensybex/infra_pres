@@ -27,8 +27,7 @@ class FinancialsRoiSlide extends FlutterDeckSlide {
             crossAxisAlignment: CrossAxisAlignment.start,
             children: <Widget>[
               const NeoHeadline(
-                title:
-                    'Экономика AI-платформы: альтернативы дороже, ROI до 30×',
+                title: 'Экономика AI-платформы',
                 subtitle:
                     'Оцениваем стоимость типовых сценариев, затем фиксируем бюджет инициативы под ключ',
               ),

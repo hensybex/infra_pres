@@ -322,7 +322,7 @@ class _CategoryDetail extends StatelessWidget {
             ),
             const Spacer(),
             Text(
-              'Каждый мини-пакет можно встроить в дорожную карту или продать партнёру как отдельный продукт.',
+              'Каждый мини-пакет можно встроить в дорожную карту как отдельный продукт.',
               textAlign: alignRight ? TextAlign.right : TextAlign.left,
               style: theme.textTheme.bodyMedium?.copyWith(
                 color: NeoColors.textSecondary,
